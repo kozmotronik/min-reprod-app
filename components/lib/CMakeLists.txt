@@ -1,0 +1,14 @@
+idf_component_register(
+    SRCS
+        "bleprph.c"
+        "bleprph_gap.c"
+        "bleprph_gatt.c"
+    INCLUDE_DIRS 
+        "include"
+        "priv_include"
+    REQUIRES
+        esp_event
+    PRIV_REQUIRES
+        nvs_flash
+        relay_chn
+        bt)
